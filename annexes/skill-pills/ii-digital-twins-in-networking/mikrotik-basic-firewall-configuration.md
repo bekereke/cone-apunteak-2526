@@ -98,7 +98,7 @@ Rules are processed from top to bottom. Always place your "Accept" rules at the 
 {% hint style="warning" %}
 Let's proof that the firewall is running okay:\
 -**Disable rules:** Put their computer on the WAN network and ping your router's public IP (`192.168.69.201`). You'll get an answer.\
-&#xNAN;**-Enabled rules:** Activate the drop all from WAN rule. Now the ping will fail.\
+**-Enabled rules:** Activate the drop all from WAN rule. Now the ping will fail.\
 -**Winbox test:** Try to access Winbox through that public IP. The firewall will deny him access, but the student connected from the LAN cable will continue to manage it smoothly.
 {% endhint %}
 

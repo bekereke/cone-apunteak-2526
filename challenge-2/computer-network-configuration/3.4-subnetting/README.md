@@ -44,7 +44,7 @@ By subnetting, we:
 
 ### Key Concepts in Subnetting <a href="#key-concepts-in-subnetting" id="key-concepts-in-subnetting"></a>
 
-<table data-view="cards"><thead><tr><th></th><th></th></tr></thead><tbody><tr><td><h4 id="ip-addressing"><a href="../3.3-ip-addressing/">IP Addressing</a></h4></td><td>Network Portion + Host Portion</td></tr><tr><td><a href="../3.3-ip-addressing/3.3.2-classful-addressing.md">Network Classes</a></td><td>Classes A-B-C-D-E</td></tr><tr><td><a href="../3.3-ip-addressing/3.3.1-subnet-mask.md">Subnet Mask usage</a></td><td>Matching (Bitwise AND)</td></tr></tbody></table>
+<table data-view="cards"><thead><tr><th></th><th></th></tr></thead><tbody><tr><td><h4 id="ip-addressing"><a href="../3.3-ip-addressing/">IP Addressing</a></h4></td><td>Network Portion + Host Portion</td></tr><tr><td><a href="../3.3-ip-addressing/3.3.1-classful-addressing.md">Network Classes</a></td><td>Classes A-B-C-D-E</td></tr><tr><td><a href="../3.3-ip-addressing/3.3.2-subnet-mask.md">Subnet Mask usage</a></td><td>Matching (Bitwise AND)</td></tr></tbody></table>
 
 ### Subnetting Workflow <a href="#how-subnetting-works" id="how-subnetting-works"></a>
 

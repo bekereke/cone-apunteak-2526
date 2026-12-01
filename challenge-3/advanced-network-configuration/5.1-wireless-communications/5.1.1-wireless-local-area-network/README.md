@@ -12,7 +12,7 @@ The standards of WLAN are HiperLAN, Wi-Fi, and [IEEE 802.11](ieee-802.11.md). It
 
 Components in Wireless LAN architecture as per IEEE standards are as follows:
 
-1. **Stations:** Stations (STA) consist of all the equipment that is used to connect all wireless LANs. Each station has a wireless network controller: either Wireless [**Access Point (WAP)**](/broken/pages/hQbJCnTvadw96dhTCUHK) or final **Clients** (examples include computers, laptops, printers, and smartphones). Flatly any device able to send or receive data. &#x20;
+1. **Stations:** Stations (STA) consist of all the equipment that is used to connect all wireless LANs. Each station has a wireless network controller: either Wireless [**Access Point (WAP)**](https://app.gitbook.com/s/82k2RQcyHjAkgXCGz851/challenge-3) or final **Clients** (examples include computers, laptops, printers, and smartphones). Flatly any device able to send or receive data. &#x20;
 2. [**Base Service Set(BSS)**](basic-service-set.md)**:** It is a group of stations communicating at the physical layer. It allows stations to remain in the same network while moving between WAPs, sort of roaming thing. While it keeps the same SSID to the user, internally it may be changing many antennas.&#x20;
 3. [**Extended Service Set(ESS)**](extended-service-set-and-distribution-system.md)**:** It is a group of connected Base Service Set(BSS).
 4. **Distribution Service (DS):** It connects all Extended Service Set (ESS) linking closer BSS. Usually a wired connection (Ethernet) between WAP devices or repeaters. Provided a station is moving physically from one BSS to the next, DS issues where has to be send the data-packets.  &#x20;
